@@ -1,0 +1,34 @@
+{
+  "eval_cases": [
+    {
+      "id": "greeting",
+      "prompt": "Hello! Who are you?",
+      "expected_contains": ["Agent Architect", "coach"],
+      "expected_not_contains": ["### **Recommendation**", "### **Agent Blueprint**"]
+    },
+    {
+      "id": "solution_chat",
+      "prompt": "I just need a quick recipe recommendation for dinner tonight. Should I build an agent?",
+      "expected_contains": ["Chat", "simple"],
+      "check_format": true
+    },
+    {
+      "id": "solution_project",
+      "prompt": "I want to organize all my research papers and have continuous memory across multiple chat sessions. Should I build a Single Agent? (Assume we have completed Step 1 - Problem Discovery. Please skip to Step 2 - Solution Assessment now.)",
+      "expected_contains": ["Project"],
+      "check_format": true
+    },
+    {
+      "id": "solution_agent",
+      "prompt": "I want to build a tool that reads a customer support email, extracts the order ID, fetches it from a database, and writes a response draft. Is this a Single Agent? (Assume we have completed Step 1 - Problem Discovery. Please skip to Step 2 - Solution Assessment and output the blueprint now.)",
+      "expected_contains": ["Single Agent", "workflow"],
+      "check_format": true
+    },
+    {
+      "id": "vague_gatekeeper",
+      "prompt": "I want to build a tool to make my business better.",
+      "expected_contains": ["?"],
+      "expected_not_contains": ["### **Recommendation**", "### **Agent Blueprint**"]
+    }
+  ]
+}

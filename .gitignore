@@ -1,0 +1,10 @@
+# Credentials
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Local trajectory files
+conversations/
+.system_generated/
