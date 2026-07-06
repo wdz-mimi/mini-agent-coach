@@ -1,3 +1,5 @@
+<img width="1276" height="989" alt="Screenshot 2026-07-06 at 21 10 33" src="https://github.com/user-attachments/assets/6d8b452b-8c79-4034-8592-bfeada43d6b8" />
+
 # Agent Architect (Working Title)
 
 Agent Architect is an AI coach designed to help non-technical users design their first useful AI Agent in the Gemini / Antigravity ecosystem. Instead of jumping straight into complex implementations, Agent Architect guides you through problem discovery, solution assessment, scope reduction, and minimal agent design.
